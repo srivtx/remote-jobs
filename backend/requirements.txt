@@ -1,0 +1,20 @@
+# Backend Dependencies for Remote Job Aggregator
+# Install with: pip install -r requirements.txt
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# Database
+sqlalchemy==2.0.25
+
+# Job Fetching
+feedparser==6.0.10
+requests==2.31.0
+httpx==0.26.0
+
+# Scheduling
+apscheduler==3.10.4
+
+# CORS support
+python-multipart==0.0.6
